@@ -1,0 +1,48 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/.develocity/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+.factorypath
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / local env
+*.log
+.env
+.env.local
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Local dev config holding secrets (keep the *.example template committed)
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# Internal planning / agent docs — kept locally, not published
+HUZMA_PLAN.md
+SNDR_PLAN.md
+CLAUDE.md

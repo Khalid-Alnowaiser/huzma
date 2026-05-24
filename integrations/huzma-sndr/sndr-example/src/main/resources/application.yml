@@ -1,0 +1,16 @@
+huzma:
+  sndr:
+    # Supply the key via the SNDR_API_KEY env var, or via application-local.yml.
+    api-key: ${SNDR_API_KEY:}
+
+demo:
+  sndr:
+    # Full webhook signing secret (whsec_...), copied once from the SNDR dashboard.
+    # Needed only to verify inbound deliveries at POST /webhooks/sndr.
+    webhook-secret: ${SNDR_WEBHOOK_SECRET:}
+
+spring:
+  # Auto-import a gitignored local file if present, so you can keep your key in a file
+  # instead of exporting an env var. Copy application-local.yml.example -> application-local.yml.
+  config:
+    import: "optional:file:./application-local.yml"

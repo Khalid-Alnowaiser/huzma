@@ -1,0 +1,17 @@
+# Local dev key for the SNDR example app.
+#
+# 1. Copy this file to "application-local.yml" (same directory).
+# 2. Put your real key below.
+# 3. Run: ../../mvnw -pl sndr-example spring-boot:run
+#
+# application-local.yml is gitignored and auto-imported by application.yml.
+
+huzma:
+  sndr:
+    api-key: sndr_live_or_test_key_here
+
+# Optional: only needed to verify inbound webhooks at POST /webhooks/sndr.
+# Copy the full whsec_... secret shown once in the SNDR dashboard.
+demo:
+  sndr:
+    webhook-secret: whsec_your_full_secret_here
